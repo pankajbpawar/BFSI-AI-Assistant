@@ -1,0 +1,55 @@
+BFSI Call Center AI Assistant
+Technical Documentation
+1. Introduction
+
+This project implements a lightweight and compliant AI assistant for handling common Banking, Financial Services, and Insurance (BFSI) customer queries. The system is designed to run locally using a small language model and prioritizes responses from a curated dataset to ensure accuracy and regulatory compliance.
+
+2. Objectives
+
+Provide fast and accurate BFSI responses
+
+Run fully offline with a local model
+
+Follow dataset-first response strategy
+
+Use RAG for complex financial questions
+
+3. Technology Stack
+
+Python
+
+Streamlit
+
+SentenceTransformers
+
+FAISS
+
+Ollama (Local LLM)
+
+4. System Architecture
+
+User → Streamlit UI → Similarity Engine → Local LLM → RAG → Response
+
+5. Dataset Layer
+
+A curated dataset of 150+ BFSI questions in Alpaca format is used as the primary response layer. If a strong similarity match is found, the stored response is returned directly.
+
+6. Local Small Language Model
+
+A lightweight local LLM is used to generate answers when no dataset match exists. This ensures offline capability and privacy.
+
+7. RAG Layer
+
+For complex queries such as interest calculations and EMI policies, a Retrieval-Augmented Generation layer retrieves relevant policy documents and provides grounded answers.
+
+8. Security and Guardrails
+
+No guessing of financial numbers
+
+No generation of fake rates
+
+Out-of-domain queries are rejected
+
+9. Conclusion
+
+The system demonstrates a practical and scalable approach to building a compliant BFSI AI assistant using local models and retrieval techniques.

@@ -1,0 +1,3 @@
+Interest rates are calculated monthly.
+Late payment penalty is 2% of EMI.
+EMI = (P*R*(1+R)^N)/((1+R)^N-1)
